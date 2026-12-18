@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm Tricia — currently building [yellowdex.ai](https://yellowdex.ai).
+I'm Tricia — currently building [nixoku](https://nixoku.com) and [yellowdex.ai](https://yellowdex.ai).
 
 ### 🔥 Track my token burn
 
